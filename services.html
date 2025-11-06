@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | PocketKharcha</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <style>
+        body, html {
+            height: 100%;
+            margin: 0;
+            color: white;
+            font-family: 'Poppins', sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* 🎥 Background Video */
+        .bg-video {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: -2;
+        }
+
+        /* 🌌 Overlay */
+        .overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.65);
+            z-index: -1;
+        }
+
+        /*  Navbar */
+        .navbar {
+            background: rgba(0, 0, 0, 0.8);
+            backdrop-filter: blur(6px);
+        }
+
+        .navbar-brand {
+            font-weight: 700;
+            color: cyan !important;
+            text-shadow: 0 0 10px cyan;
+        }
+        .nav-link {
+            color: #fff !important;
+            transition: 0.3s;
+        }
+        .nav-link:hover {
+            color: #0dcaf0 !important;
+        }
+        /*  Service Cards */
+        .service-card {
+            background: rgba(0, 0, 0, 0.75);
+            border: 1px solid rgba(0, 255, 255, 0.3);
+            border-radius: 20px;
+            padding: 30px;
+            text-align: center;
+            transition: all 0.4s ease;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+        }
+
+        .service-card:hover {
+            transform: translateY(-12px);
+            border-color: cyan;
+            box-shadow: 0 0 25px rgba(0, 255, 255, 0.6);
+            background: rgba(0, 0, 0, 0.85);
+        }
+
+        .service-card i {
+            font-size: 50px;
+            color: cyan;
+            margin-bottom: 15px;
+            text-shadow: 0 0 15px cyan;
+        }
+
+        .service-card h5 {
+            color: cyan;
+            font-weight: 600;
+            margin-top: 10px;
+        }
+
+        .service-card p {
+            font-size: 15px;
+            color: #ddd;
+            margin-top: 10px;
+        }
+
+        h2.text-info {
+            text-shadow: 0 0 10px cyan;
+        }
+
+        footer {
+            background: rgba(0, 0, 0, 0.85);
+            padding: 20px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+<!--  Background -->
+<video autoplay muted loop playsinline class="bg-video">
+    <source src="img/0_Mobile_App_Financial_App_3840x2160.mp4" type="video/mp4">
+</video>
+<div class="overlay"></div>
+
+<!--  Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">PocketKharcha</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+            <ul class="navbar-nav">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="About.html">About</a></li>
+                <li class="nav-item"><a class="nav-link active" href="services.html">Services</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                <li class="nav-item"><a class="nav-link" href="signin.html">Sign In</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Services Section -->
+<section class="py-5 text-center" style="margin-top: 100px; position: relative; z-index: 1;">
+    <div class="container">
+        <h2 class="fw-bold text-info mb-3">Our Smart Services</h2>
+        <p class="text-light mb-5">Manage your money with intelligence — PocketKharcha makes budgeting simple, visual, and smart.</p>
+
+        <div class="row g-4">
+
+            <!-- Expense Tracking -->
+            <div class="col-md-4">
+                <div class="service-card">
+                    <i class="bi bi-cash-stack"></i>
+                    <h5>Expense Tracking</h5>
+                    <p>Track your daily expenses, categorize them automatically, and get visual breakdowns of where your money goes.</p>
+                </div>
+            </div>
+
+            <!--  Budget Planning -->
+            <div class="col-md-4">
+                <div class="service-card">
+                    <i class="bi bi-pie-chart-fill"></i>
+                    <h5>Budget Planning</h5>
+                    <p>Set smart monthly budgets and get real-time alerts before you exceed your spending limits.</p>
+                </div>
+            </div>
+
+            <!-- Report & Insights -->
+            <div class="col-md-4">
+                <div class="service-card">
+                    <i class="bi bi-graph-up-arrow"></i>
+                    <h5>Reports & Insights</h5>
+                    <p>Understand your spending trends with intuitive graphs and reports tailored to your lifestyle.</p>
+                </div>
+            </div>
+
+            <!--  Goal Savings -->
+            <div class="col-md-4">
+                <div class="service-card">
+                    <i class="bi bi-piggy-bank-fill"></i>
+                    <h5>Goal-Based Savings</h5>
+                    <p>Save for specific goals like travel or gadgets with intelligent savings reminders and progress tracking.</p>
+                </div>
+            </div>
+
+            <!-- Bill Reminders -->
+            <div class="col-md-4">
+                <div class="service-card">
+                    <i class="bi bi-bell-fill"></i>
+                    <h5>Bill Reminders</h5>
+                    <p>Never miss a due date — get smart reminders for bills, EMI payments, and subscriptions.</p>
+                </div>
+            </div>
+
+            <!--  Multi-Device Sync -->
+            <div class="col-md-4">
+                <div class="service-card">
+                    <i class="bi bi-cloud-arrow-up-fill"></i>
+                    <h5>Cloud Sync</h5>
+                    <p>Access your financial data anywhere, anytime — securely synced across all your devices.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!--  Footer -->
+<footer class="bg-dark text-center text-white py-3">
+    <div class="container">
+        <h6 class="text-info fw-bold mb-1">PocketKharcha</h6>
+        <p class="small mb-2">© 2025 PocketKharcha. All Rights Reserved.</p>
+        <div class="mb-2">
+            <a href="#" class="text-info mx-2"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="text-info mx-2"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="text-info mx-2"><i class="bi bi-twitter"></i></a>
+        </div>
+        <div>
+            <a href="index.html" class="text-white-50 text-decoration-none mx-2">Home</a> |
+            <a href="About.html" class="text-white-50 text-decoration-none mx-2">About</a> |
+            <a href="services.html" class="text-white-50 text-decoration-none mx-2">Services</a> |
+            <a href="contact.html" class="text-white-50 text-decoration-none mx-2">Contact</a>
+        </div>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

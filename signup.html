@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PocketKharcha | Sign Up</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <style>
+
+        .navbar {
+            background: rgba(0, 0, 0, 0.8);
+            backdrop-filter: blur(6px);
+        }
+
+        .navbar-brand {
+            font-weight: 700;
+            color: cyan !important;
+            text-shadow: 0 0 10px cyan;
+        }
+        .nav-link {
+            color: #fff !important;
+            transition: 0.3s;
+        }
+        .nav-link:hover {
+            color: #0dcaf0 !important;
+        }
+
+    </style>
+</head>
+<body class="bg-dark text-light">
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">PocketKharcha</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+            <ul class="navbar-nav">
+                <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="About.html">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                <li class="nav-item"><a class="nav-link" href="signin.html">Sign In</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Sign Up Section -->
+<div class="d-flex align-items-center justify-content-center vh-100" style="background-color: #3b4362;">
+    <div class="card p-4 shadow-lg" style="width: 380px; background-color: #4a5072; border: none;">
+        <h4 class="text-center text-info fw-bold mb-3">Sign Up</h4>
+
+        <form>
+            <div class="mb-3">
+                <label for="fullname" class="form-label text-white-50">Full Name</label>
+                <input type="text" class="form-control" id="fullname" placeholder="Enter your name" required>
+            </div>
+            <div class="mb-3">
+                <label for="email" class="form-label text-white-50">Email address</label>
+                <input type="email" class="form-control" id="email" placeholder="Enter your email" required>
+            </div>
+            <div class="mb-3">
+                <label for="password" class="form-label text-white-50">Password</label>
+                <input type="password" class="form-control" id="password" placeholder="Create a password" required>
+            </div>
+            <div class="mb-3">
+                <label for="confirmPassword" class="form-label text-white-50">Confirm Password</label>
+                <input type="password" class="form-control" id="confirmPassword" placeholder="Confirm your password" required>
+            </div>
+            <button type="submit" class="btn btn-info w-100 text-white fw-semibold">Sign Up</button>
+        </form>
+
+        <div class="text-center mt-3">
+            <small class="text-white-50">Already have an account?
+                <a href="signin.html" class="text-info text-decoration-none">Sign In</a>
+            </small>
+        </div>
+    </div>
+</div>
+
+<!-- Footer -->
+<footer class="bg-dark text-center text-white py-3">
+    <div class="container">
+        <h6 class="text-info fw-bold mb-1">PocketKharcha</h6>
+        <p class="small mb-2">© 2025 PocketKharcha. All Rights Reserved.</p>
+        <div class="mb-2">
+            <a href="#" class="text-info mx-2"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="text-info mx-2"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="text-info mx-2"><i class="bi bi-twitter"></i></a>
+        </div>
+        <div>
+            <a href="#" class="text-white-50 text-decoration-none mx-2">Home</a> |
+            <a href="#" class="text-white-50 text-decoration-none mx-2">About</a> |
+            <a href="#" class="text-white-50 text-decoration-none mx-2">Services</a> |
+            <a href="#" class="text-white-50 text-decoration-none mx-2">Contact</a>
+        </div>
+    </div>
+</footer>
+<script src="signup.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+</body>
+</html>
